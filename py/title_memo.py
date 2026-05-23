@@ -1,13 +1,13 @@
 """
-ComfyUI-Title-Memo — Canvas Annotation Node
+ComfyUI-Title-Memo - Canvas Annotation Node
 纯前端实现，Python 仅负责节点注册。
-作者: 穿山阅海 | 版本: 2.0
-COPYRIGHT © WOS AI STUDIO | 穿山阅海
+作者: 穿山阅海 | 版本: 3.0
+COPYRIGHT © 2026 WOS AI STUDIO | 穿山阅海
 """
 
 
 class TitleMemo:
-    """画布注释节点 — 无输入输出端口，所有渲染与交互由前端 JS 处理。"""
+    """画布注释节点 - 无输入输出端口，所有渲染与交互由前端 JS 处理。"""
 
     @classmethod
     def INPUT_TYPES(cls):

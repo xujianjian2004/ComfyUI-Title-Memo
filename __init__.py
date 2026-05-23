@@ -1,6 +1,6 @@
 """
-ComfyUI-Title-Memo — 节点注册入口
-作者: 穿山阅海 | 版本: 2.0
+ComfyUI-Title-Memo - 节点注册入口
+作者: 穿山阅海 | 版本: 3.0
 COPYRIGHT © WOS AI STUDIO | 穿山阅海
 """
 

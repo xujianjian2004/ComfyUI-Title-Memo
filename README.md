@@ -1,7 +1,6 @@
 # ComfyUI-Title-Memo
 
-A lightweight ComfyUI canvas annotation node with rich styles, built-in presets, and customizable settings.
-一个轻量级的 ComfyUI 画布注释节点（已适配 Nodes 2.0），具有丰富的样式、内置预设和自定义设置功能，可直接在工作流画布上添加标题、备注与说明。
+一个轻量级的 ComfyUI 画布注释节点，具有丰富的样式、内置预设和自定义设置功能，可直接在工作流画布上添加标题、备注与说明。节点完美适配 Nodes 2.0，支持Markdown格式。A lightweight ComfyUI canvas annotation node with rich styles, built-in presets, and customizable settings.
 
 ---
 
@@ -21,10 +20,10 @@ A lightweight ComfyUI canvas annotation node with rich styles, built-in presets,
 ## 🖱️ 基本操作
 
 | 操作 | 效果 |
-|---|---|
-| 单击节点 | 进入文字编辑模式 |
-| 双击节点 | 打开样式编辑器 |
+| --- | --- |
+| 双击节点 | 编辑内容，并打开样式编辑器 |
 | 拖拽边缘 | 手动调整节点宽度与高度 |
+
 ---
 
 ## 🎨 样式编辑器
@@ -35,12 +34,13 @@ A lightweight ComfyUI canvas annotation node with rich styles, built-in presets,
 
 **内置预设（一键应用）**
 
-| 预设 | 说明 |
-|---|---|
-| 透明注释 | 全透明背景，无边框，白色文字，适合轻量注释（32px） |
-| 大标题 | 深蓝背景，蓝色发光边框与阴影，加粗大字（80px） |
-| 小标题 | 深绿背景，绿色细边框与光晕，正常中字（60px） |
-| 备注框 | 暖琥珀背景，金色边框，正常字重（12px），适合多行说明 |
+| 预设 | 风格 | 字号 |
+| --- | --- | --- |
+| 大标题 | 蓝色背景，白色加粗文字，圆角边框，适合工作流大标题 | 72px |
+| 小标题 | 紫色背景，白色加粗文字，圆角边框，适合工作流小标题| 52px |
+| 正文 | 暗红棕背景，白色普通文字，带边框，适合多行说明 | 36px |
+| 摘要 | 绿色背景，白色普通文字，带边框，适合摘要性文字 | 24px |
+| 注释 | 无色透明背景，白色普通文字，无边框，适合轻量注释 | 52px |
 
 **自定义预设**
 
@@ -49,8 +49,9 @@ A lightweight ComfyUI canvas annotation node with rich styles, built-in presets,
 ---
 
 ## 🖼️ 样式预览 Demo Preview
+
 <p align="center">
-  <img src="https://github.com/xujianjian2004/ComfyUI-Title-Memo/blob/main/ComfyUI-Title-Memo-Preview.jpg?raw=true" width="800"/>
+  <img src="https://raw.githubusercontent.com/xujianjian2004/ComfyUI-Title-Memo/refs/heads/main/ComfyUI-Title-Memo-Preview.jpg" width="800"/>
 </p>
 
 ### 文字设置
@@ -62,45 +63,24 @@ A lightweight ComfyUI canvas annotation node with rich styles, built-in presets,
 **背景 / 文字 / 字重**
 
 | 控件 | 说明 |
-|---|---|
-| 背景拾色器 | 控制节点底色（配合透明度使用）|
+| --- | --- |
+| 背景拾色器 | 控制节点底色（配合透明度使用） |
 | 文字拾色器 | 控制文字颜色 |
-| 细 / 中 / 粗 | 切换字体粗细（lighter / normal / bold）|
+| 细 / 中 / 粗 | 切换字体粗细（lighter / normal / bold） |
 
 ---
 
 ### 数值调节
 
 | 参数 | 范围 | 说明 |
-|---|---|---|
-| 大小 | 8 – 100 px | 文字字号，修改后节点高度实时自适应 |
-| 透明 | 0 – 100 % | 背景填充透明度（0% 即全透明）|
-| 行距 | 0.8 – 3.0 | 行间距倍数，默认 1.5 |
-
----
-
-### 边框 & 阴影
-
-边框与阴影**共用一个拾色器**，调整颜色时两者同步联动。
-
-| 参数 | 范围 | 说明 |
-|---|---|---|
-| 边框粗细 | 0 – 10 px | 0 px 即无边框 |
-| 阴影模糊 | 0 – 30 | 发光 / 阴影扩散半径 |
-
----
-
-### 圆角
-
-| 参数 | 范围 | 说明 |
-|---|---|---|
-| 圆角 | 0 – 30 px | 节点与边框的圆角半径 |
-
----
-
-### 选中状态视觉反馈
-
-所有按钮（对齐、字重）选中时显示深绿色背景配金色边框，未选中时显示深灰色背景配细边框，状态清晰可辨。
+| --- | --- | --- |
+| 大小 | 8 – 200 px | 文字字号，修改后节点高度实时自适应 |
+| 行距 | 0.8 – 3.0 | 行间距倍数，默认 1.4 |
+| 透明 | 0 – 100 % | 背景填充透明度（0% 即全透明） |
+| 边框 | 0 – 10 px | 0 px 即无边框 |
+| 阴影 | 0 – 60 px | 发光 / 阴影扩散半径 |
+| 圆角 | 0 – 300 px | 节点与边框的圆角半径 |
+| 内边距 | 0 – 60 px | 文字与节点边缘的距离，默认 20 px |
 
 ---
 
@@ -125,22 +105,45 @@ git clone https://github.com/xujianjian2004/ComfyUI-Title-Memo.git
 
 ```
 ComfyUI-Title-Memo/
-├── __init__.py          # 节点注册 & WEB_DIRECTORY 导出
+├── __init__.py              # 节点注册 & WEB_DIRECTORY 导出
 ├── py/
-│   └── title_memo.py    # Python 节点类（轻量后端）
+│   └── title_memo.py        # Python 节点类（轻量后端）
+├── ComfyUI-Title-Memo-Preview.jpg # 节点预览图
 ├── js/
-│   └── title-memo.js    # 全部前端逻辑与样式编辑器
+│   ├── title-memo.js        # 前端入口（LiteGraph 扩展注册）
+│   └── modules/
+│       ├── constants.js     # 主题色、预设、常量、工具函数
+│       ├── dom.js           # DOM 注入、Vue 兼容、滑块样式
+│       ├── markdown.js      # Markdown 解析器
+│       ├── renderer.js      # Canvas 渲染引擎
+│       ├── ui.js            # 样式面板与文本编辑器
+│       └── utils.js         # 字体检测、颜色转换
 ├── workflows/
-│   └── Title-Memo_example.json  # 示例工作流
-├── LICENSE
-├── pyproject.toml
-├── requirements.txt
-└── README.md
+│   └── Title-Memo_example.json   # 示例工作流
+├── LICENSE                 # MIT 开源协议
+├── pyproject.toml           # 核心配置文件
+├── requirements.txt         # Python 依赖清单
+└── README.md                # 使用说明书
 ```
 
 ---
 
-## 2.0版更新日志
+## v3.0版
+
+- 内置样式预设并适配大标题 / 小标题 / 正文 / 摘要 / 注释
+- Canvas 原生绘制 + Vue DOM 双模式自动适配
+- 支持Markdown格式，超链接自动识别（http/https/www/[[链接]]）
+- 字符级 CJK/英文混排自动换行 + 行首禁排规则
+- 字体自动检测（读取 ComfyUI CSS 变量，TTL 缓存）
+- 节点固定（pinned）+ 点击穿透
+- 优化代码结构和变量命名
+- 提升Vue / Nodes 2.0 兼容性
+- 样式设置界面UI美化
+- 提升整体代码可维护性
+
+---
+
+## 2.0版
 
 - 重构代码，消除重复绘制与冗余样式
 - 优化监听范围，提升性能
@@ -150,13 +153,24 @@ ComfyUI-Title-Memo/
 - 无破坏性更新，可直接替换使用
 
 ---
+
+## 1.0版
+
+- 初始版本，支持基础的标题、备注与说明。
+
+---
 ## 🛠 技术说明
 
 - 遵循 [ComfyUI 自定义节点规范](https://docs.comfy.org/zh-CN/custom-nodes/overview)
+- 纯前端实现，Python 仅负责节点注册，所有渲染与交互由前端 JS 处理
 - 文字区域为真实 DOM `<textarea>` 元素，叠加在 canvas 上方，享有完整的原生编辑能力
 - 节点外观（背景、边框、阴影、圆角）通过 `onDrawBackground` 在 canvas 上绘制
 - 文字字号与内边距随 `canvas.ds.scale` 等比缩放，确保在任意画布缩放级别下文字与节点等比一致
-- 节点高度通过临时将 textarea 压缩至 1px 后读取 `scrollHeight` 动态计算，在输入、删除、改字号、改行距、切换预设时实时双向调整；宽度保持用户设定值，文字超出自动换行
+- 节点高度通过动态计算，在输入、删除、改字号、改行距、切换预设时实时双向调整；宽度保持用户设定值，文字超出自动换行
+- **Markdown 支持**：支持粗体、斜体、删除线、代码、链接、图片、标题、列表、任务、表格、分隔线等格式
+- **超链接识别**：自动识别网址链接格式，支持点击跳转
+- **智能换行**：CJK/英文混排自动换行 + 行首禁排规则（标点符号不换行）
+- **双模式渲染**：Canvas 原生绘制 + Vue DOM 双模式自动适配，兼容 ComfyUI Nodes 2.0
 - 样式状态通过 `onSerialize` / `onConfigure` 完整序列化至工作流 JSON
 - 自定义预设存储于 `localStorage`，刷新页面后保留
 - 内置 MutationObserver 自动清除 ComfyUI Vue 渲染产生的节点 Badge，保持界面整洁
@@ -166,5 +180,6 @@ ComfyUI-Title-Memo/
 
 ## 📄 许可证
 
-MIT License — COPYRIGHT © WOS AI STUDIO | 穿山阅海
+MIT License — COPYRIGHT © 2026 WOS AI STUDIO | 穿山阅海
+
 详见 [LICENSE](./LICENSE) 文件。

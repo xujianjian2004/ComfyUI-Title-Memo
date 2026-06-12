@@ -1,3 +1,3 @@
 # ComfyUI-Title-Memo — 无 Python 依赖
-# 作者: 穿山阅海 | 版本: 3.0
-# COPYRIGHT © 2026 WOS AI STUDIO | 穿山阅海
+# 作者: 穿山阅海 | 版本: 4.0
+# COPYRIGHT © WOSAI STUDIO | 穿山阅海

@@ -1,7 +1,7 @@
 """
 ComfyUI-Title-Memo - 节点注册入口
-作者: 穿山阅海 | 版本: 3.0
-COPYRIGHT © WOS AI STUDIO | 穿山阅海
+作者: 穿山阅海 | 版本: 4.0
+COPYRIGHT © WOSAI STUDIO | 穿山阅海
 """
 
 import os

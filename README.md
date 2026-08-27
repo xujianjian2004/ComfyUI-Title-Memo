@@ -1,3 +1,5 @@
+
+
 # ComfyUI-Title-Memo
 
 一个功能丰富的 ComfyUI 画布注释节点，具有丰富的样式、内置预设、渐变背景、自定义设置等功能，可直接在工作流画布上添加标题、备注与说明。节点完美适配 Nodes 2.0，支持 Markdown 格式。A feature-rich ComfyUI canvas annotation node with rich styles, built-in presets, gradient backgrounds, and customizable settings.
@@ -102,7 +104,7 @@
 ### 通过 ComfyUI Manager（推荐）
 
 - 安装：在 Manager 中搜索 **ComfyUI-Title-Memo**，点击安装后重启 ComfyUI；
-- 使用：在画布空白处双击或左侧"节点"中，搜索"Title Memo"。
+- 使用：在画布空白处双击或左侧"节点"中，搜索"Title-Memo"。
 
 ### 手动安装
 
